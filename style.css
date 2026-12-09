@@ -1,0 +1,40 @@
+body {
+    background-color: #faf5ff;
+    color: #2e2a47;
+    font-family: sans-serif;
+}
+
+header {
+    background-color: #ede9fe;
+}
+
+nav a {
+    color: #4c1d95;
+    background-color: #f3e8ff;
+}
+
+nav a:hover {
+    background-color: #ddd6fe;
+}
+
+main {
+    background-color: #ffffff;
+}
+
+section, article {
+    background-color: #fdf2f8;
+}
+
+a.btn, button {
+    background-color: #fbcfe8;
+    color: #831843;
+}
+
+a.btn:hover, button:hover {
+    background-color: #f9a8d4;
+}
+
+footer {
+    background-color: #ede9fe;
+    color: #4c1d95;
+}
